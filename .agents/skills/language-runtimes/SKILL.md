@@ -143,7 +143,6 @@ my-polyglot:
 
 ## Used In Boxes
 
-- `/charly-coder:arch-coder` — pacman-based sibling.
 - the now-retired deb-based siblings — they consumed the dotnet-install.sh plan step.
 
 ## Related Candies
