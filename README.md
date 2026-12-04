@@ -40,8 +40,7 @@ my-polyglot:
 - `charly.yml` — the `language-runtimes:` candy entity (the per-distro package
   sections, the `dotnet-install.sh` cross-distro plan step, the `check:`
   assertions, and the embedded `language-runtimes-skill:` skill entity).
-- `CHANGELOG/` — per-CalVer release history.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
